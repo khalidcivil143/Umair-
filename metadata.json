@@ -1,0 +1,6 @@
+{
+  "name": "Laras Buy",
+  "description": "Artisan floral arrangements and keepsake gift hampers with occasion filtering, custom gift card messages, slide-out bag checkout, and instant WhatsApp quick ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
